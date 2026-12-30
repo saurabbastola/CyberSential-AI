@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Data: CIC-IDS2017 is large and has its own licence terms - download it yourself
+dataset/*
+!dataset/.gitkeep
+
+# Trained artefacts are reproducible (python -m src.train_model, seed 42)
+models/*.pkl
+models/metrics.json
+
+# Runtime logs
+logs/*.csv
+logs/*.log
+logs/*.tmp
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

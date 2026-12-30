@@ -1,0 +1,2 @@
+# Optional live-monitoring prototype only (live_monitor/). Needs root/Administrator; Npcap on Windows.
+scapy>=2.5
